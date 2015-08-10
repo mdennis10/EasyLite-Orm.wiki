@@ -13,4 +13,4 @@ EasyliteOrm is design for minimal configuration so developers can get up and run
 - VERSION            - Current database version
 - MODEL_PACKAGE_NAME - Package name which contains entity classes
 
-The DATABASE will create <em> easylite.db </em> by default and VERSION <em>1</em> will be used by default when not defined, however the MODEL_PACKAGE_NAME are required because EasyliteOrm uses this to load entity classes from classpath. The library also automatically handles upgrading of database schema once version is incremented. 
+The DATABASE will create <em> easylite.db </em> by default and VERSION <em>1</em> will be used by default when not defined, however the MODEL_PACKAGE_NAME are required because EasyliteOrm uses this to load entity classes from classpath. The library also automatically handles upgrading of database schema once version is incremented. The framework will drop the database schema and data and recreate it when you do an upgrade
